@@ -1,6 +1,6 @@
 # 🏷️ Auction Monitor Results
 
-**Last Updated:** 2026-12-28 03:49 PM EST
+**Last Updated:** 2026-12-29 12:57 PM EST
 
 ## 📋 Workflow Status
 
@@ -11,8 +11,8 @@
 ## 📊 Overall Statistics
 
 - **Total Matches Found:** 0 (Score ≥ 70)
-- **Items Seen Today:** 0
-- **Total Items Tracked (DB):** 11021
+- **Items Seen Today:** 3
+- **Total Items Tracked (DB):** 11024
 
 ---
 
@@ -36,7 +36,9 @@
 
 ### Garage Opener
 
-📥 **Items Scraped:** 0 | ✅ **Matched:** 0
+📥 **Items Scraped:** 3 | ✅ **Matched:** 0
+
+*Sources: capital_city: 3*
 
 *No matches found for this search*
 
